@@ -1,0 +1,58 @@
+/* index.css est genere avec le CLI autonome de Tailwind (voir README) :
+   ./tailwindcss -i maquette-two/css/input.css -o maquette-two/css/index.css */
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400..900&display=swap");
+@import "tailwindcss" source("../html"); /* tailwind cherche mes classes dans le dossier html */
+
+/* mes couleurs (bg-prune, text-ambre...)
+   violet prune + ambre : ce duo reste lisible pour les daltoniens (on ne joue jamais sur rouge/vert)
+   et chaque texte a un contraste d'au moins 4.5 avec son fond */
+@theme {
+  --font-sans: "Montserrat", sans-serif;
+  --color-prune: #2d1b3d;
+  --color-prune-clair: #45305a;
+  --color-ambre: #ffb627;
+  --color-ciel: #9ad1f5;
+  --color-sable: #f5f2ea;
+}
+
+/* header plus grand, comme la maquette 1, sans toucher au html (hors @layer = passe avant tailwind) */
+html {
+  scroll-padding-top: 6rem; /* les liens #ancre s'arretent sous le header collant */
+}
+header > nav {
+  height: 6rem;
+}
+header > nav > a img {
+  width: 110px;
+  height: auto;
+}
+#menu {
+  top: 6rem; /* le menu du burger s'ouvre juste sous le header */
+}
+/* entre 1024 et 1279 px la barre de recherche touchait "Connexion" : on la retrecit un peu */
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  #menu form {
+    width: 13rem;
+  }
+}
+
+/* footer plus compact sans toucher au html :
+   ce css est hors @layer, donc il passe avant les classes tailwind du footer (py-14, gap-10, w-40) */
+footer {
+  padding-block: 1.5rem;
+  row-gap: 1rem;
+}
+footer > img {
+  width: 6.5rem;
+}
+@media (min-width: 1024px) {
+  footer > img {
+    align-self: center; /* sur ordi : logo centre en hauteur dans sa ligne, a gauche */
+  }
+}
+footer nav ul,
+footer address {
+  margin-top: 0.5rem; /* au lieu de mt-4 */
+  gap: 0.25rem; /* liens et coordonnees plus serres */
+}

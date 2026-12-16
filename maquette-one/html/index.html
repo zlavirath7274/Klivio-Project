@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Klivio, l’allié de votre progression : les meilleures formations sur le développement personnel.">
+  <title>Klivio - L’allié de votre progression</title>
+  <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+  <header class="entete">
+    <nav class="navigation" aria-label="Navigation principale">
+      <a class="logo" href="#accueil">
+        <img src="../../images/logo.png" alt="Klivio, retour à l’accueil" width="86" height="31">
+      </a>
+
+      <!-- Sur mobile, le bouton ouvre le menu (attribut popover : natif, sans JavaScript). -->
+      <button class="burger" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
+        <img src="../../images/icons/menu.svg" alt="" width="24" height="24">
+      </button>
+      
+      <div class="menu" id="menu" popover>
+        <a class="lien-formations" href="#formations">Les formations</a>
+
+        <form class="recherche" action="#" method="get" role="search">
+          <label class="invisible" for="recherche">Rechercher une formation</label>
+          <input id="recherche" name="q" type="search" placeholder="Rechercher">
+          <button type="submit">
+            <img src="../../images/icons/recherche.svg" alt="Lancer la recherche" width="24" height="24">
+          </button>
+        </form>
+
+        <a class="bouton bouton-blanc" href="#contact">Connexion</a>
+        <a class="bouton bouton-degrade" href="#contact">Inscription</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="accueil" id="accueil" aria-labelledby="titre-accueil">
+      <img class="accueil-fond" src="../../images/bg-header.png" alt="Une femme suit une formation sur son ordinateur portable" width="1676" height="450">
+      <h1 id="titre-accueil">Klivio, l’allié de votre progression</h1>
+      <p>Les meilleures formations sur le développement personnel</p>
+      <a class="bouton bouton-blanc" href="#formations-populaires">En savoir plus</a>
+    </section>
+
+    <section id="formations" aria-label="Nos formations">
+      <section class="formations" id="formations-populaires" aria-labelledby="titre-formations-populaires">
+        <h2 id="titre-formations-populaires">Les formations populaires</h2>
+        <div class="cartes">
+          <article class="carte">
+            <img src="../../images/img-course.png" alt="Illustration de la formation Parler en public" width="305" height="206">
+            <h3>Parler en public</h3>
+            <p class="auteur">Sonia Lefèvre | Coach prise de parole</p>
+            <span class="etoiles note-5" role="img" aria-label="Note : 5 sur 5"></span>
+            <p>Gagnez en aisance et captez votre auditoire</p>
+            <p class="prix"><strong>15,99 €</strong> <del><span class="invisible">au lieu de </span>60 €</del></p>
+          </article>
+          <article class="carte">
+            <img src="../../images/img-course.png" alt="Illustration de la formation Gérer le stress" width="305" height="206">
+            <h3>Gérer le stress</h3>
+            <p class="auteur">Lucie Garnier | Formatrice</p>
+            <span class="etoiles note-4" role="img" aria-label="Note : 4 sur 5"></span>
+            <p>Apprenez à rester serein face aux défis</p>
+            <p class="prix"><strong>15,99 €</strong> <del><span class="invisible">au lieu de </span>60 €</del></p>
+          </article>
+          <article class="carte">
+            <img src="../../images/img-course.png" alt="Illustration de la formation Travailler en équipe" width="305" height="206">
+            <h3>Travailler en équipe</h3>
+            <p class="auteur">David Moreau | Expert</p>
+            <span class="etoiles note-5" role="img" aria-label="Note : 5 sur 5"></span>
+            <p>Collaborez efficacement, même à distance</p>
+            <p class="prix"><strong>15,99 €</strong> <del><span class="invisible">au lieu de </span>60 €</del></p>
+          </article>
+          <article class="carte">
+            <img src="../../images/img-course.png" alt="Illustration de la formation Gérer son temps" width="305" height="206">
+            <h3>Gérer son temps</h3>
+            <p class="auteur">Claire Dumas | Coach organisation</p>
+            <span class="etoiles note-4" role="img" aria-label="Note : 4 sur 5"></span>
+            <p>Optimisez vos journées et gagnez en efficacité</p>
+            <p class="prix"><strong>15,99 €</strong> <del><span class="invisible">au lieu de </span>60 €</del></p>
+          </article>
+        </div>
+        <a class="bouton bouton-bleu" href="#formations-recentes">Voir plus de formations</a>
+      </section>
+
+      <section class="formations formations-sombre" id="formations-recentes" aria-labelledby="titre-formations-recentes">
+        <h2 id="titre-formations-recentes">Les formations récentes</h2>
+        <div class="cartes">
+          <article class="carte">
+            <img src="../../images/img-course.png" alt="Illustration de la formation Mieux communiquer" width="305" height="206">
+            <h3>Mieux communiquer</h3>
+            <p class="auteur">Julien Martel | Coach en comm.</p>
+            <span class="etoiles note-5" role="img" aria-label="Note : 5 sur 5"></span>
+            <p>Améliorez vos échanges et votre impact relationnel</p>
+            <p class="prix"><strong>15,99 €</strong> <del><span class="invisible">au lieu de </span>60 €</del></p>
+          </article>
+          <article class="carte">
+            <img src="../../images/img-course.png" alt="Illustration de la formation Maîtriser ses émotions" width="305" height="206">
+            <h3>Maîtriser ses émotions</h3>
+            <p class="auteur">Amel Benali | Psy. du travail</p>
+            <span class="etoiles note-5" role="img" aria-label="Note : 5 sur 5"></span>
+            <p>Développez calme et intelligence émotionnelle</p>
+            <p class="prix"><strong>15,99 €</strong> <del><span class="invisible">au lieu de </span>60 €</del></p>
+          </article>
+          <article class="carte">
+            <img src="../../images/img-course.png" alt="Illustration de la formation Résoudre les problèmes" width="305" height="206">
+            <h3>Résoudre les problèmes</h3>
+            <p class="auteur">Thomas Rivière | Expert</p>
+            <span class="etoiles note-4" role="img" aria-label="Note : 4 sur 5"></span>
+            <p>Analysez, décidez et trouvez des solutions durables</p>
+            <p class="prix"><strong>15,99 €</strong> <del><span class="invisible">au lieu de </span>60 €</del></p>
+          </article>
+          <article class="carte">
+            <img src="../../images/img-course.png" alt="Illustration de la formation Leadership positif" width="305" height="206">
+            <h3>Leadership positif</h3>
+            <p class="auteur">Marc Nguyen | Consultant</p>
+            <span class="etoiles note-4" role="img" aria-label="Note : 4 sur 5"></span>
+            <p>Inspirez, motivez et fédérez votre équipe</p>
+            <p class="prix"><strong>15,99 €</strong> <del><span class="invisible">au lieu de </span>60 €</del></p>
+          </article>
+        </div>
+        <a class="bouton bouton-blanc" href="#avis-clients">Voir plus de formations</a>
+      </section>
+    </section>
+
+    <section class="avis" id="avis-clients" aria-labelledby="titre-avis">
+      <h2 id="titre-avis">Avis clients</h2>
+      <article>
+        <img src="../../images/juliette.png" alt="Portrait de Juliette" width="139" height="139">
+        <h3>Juliette</h3>
+        <span class="etoiles note-5" role="img" aria-label="Note : 5 sur 5"></span>
+        <p>J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante — parfait pour se former en autonomie.</p>
+      </article>
+      <article>
+        <img src="../../images/camille.png" alt="Portrait de Camille" width="139" height="139">
+        <h3>Camille</h3>
+        <span class="etoiles note-5" role="img" aria-label="Note : 5 sur 5"></span>
+        <p>Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.</p>
+      </article>
+    </section>
+
+    <section class="avantages" id="avantages" aria-labelledby="titre-avantages">
+      <h2 id="titre-avantages">Les avantages Klivio</h2>
+      <ul class="liste-icones">
+        <li><img src="../../images/icons/progression.svg" alt="" width="24" height="24">Suivi de sa progression</li>
+        <li><img src="../../images/icons/exercices.svg" alt="" width="24" height="24">Exercices et QCM pour la mise en pratique</li>
+        <li><img src="../../images/icons/telecharger.svg" alt="" width="24" height="24">Possibilité de télécharger/imprimer les formations</li>
+        <li><img src="../../images/icons/qualite.svg" alt="" width="24" height="24">Contenu qualitatif et vérifié</li>
+        <li><img src="../../images/icons/autonomie.svg" alt="" width="24" height="24">Suivi en autonomie, 24h/24, 7j/7</li>
+        <li><img src="../../images/icons/echanges.svg" alt="" width="24" height="24">Espaces d’échanges dédiés pour poser ses questions sur les formations</li>
+      </ul>
+      <img class="avantages-photo" src="../../images/avantages.png" alt="Une apprenante souriante suit une formation sur son ordinateur portable" width="727" height="472">
+    </section>
+
+    <section class="formateur" id="devenir-formateur" aria-labelledby="titre-devenir-formateur">
+      <img class="formateur-photo" src="../../images/become-author.png" alt="Vue de dessus d’un bureau : une personne prend des notes devant une visioconférence" width="729" height="487">
+      <h2 id="titre-devenir-formateur">Créez vos formations <span class="titre-suite">avec Klivio</span></h2>
+      <ul class="liste-icones">
+        <li><img src="../../images/icons/commission.svg" alt="" width="24" height="24">Commission unique, au pourcentage sur les ventes</li>
+        <li><img src="../../images/icons/visibilite.svg" alt="" width="24" height="24">Mise en avant sur la plateforme</li>
+        <li><img src="../../images/icons/controle.svg" alt="" width="24" height="24">Contrôle total sur le cours : contenu, prix</li>
+        <li><img src="../../images/icons/fonctionnalites.svg" alt="" width="24" height="24">Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc</li>
+        <li><img src="../../images/icons/proprietaire.svg" alt="" width="24" height="24">Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur</li>
+      </ul>
+    </section>
+
+    <section class="a-propos" id="a-propos" aria-labelledby="titre-a-propos">
+      <h2 id="titre-a-propos">À propos de Klivio</h2>
+      <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>
+      <p>Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité écessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une ducation enrichissante et équitable, guidant notre mission d'offrir des pportunités d'apprentissage de qualité</p>
+      <img class="a-propos-logo" src="../../images/logo.png" alt="Logo Klivio" width="430" height="155">
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="titre-contact">
+      <h2 id="titre-contact">Nous contacter</h2>
+      <form class="formulaire" action="#" method="post">
+        <label class="invisible" for="nom">Nom</label>
+        <input id="nom" name="nom" type="text" placeholder="Nom" autocomplete="name" required>
+        <label class="invisible" for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Email" autocomplete="email" required>
+        <label class="invisible" for="message">Votre message</label>
+        <textarea id="message" name="message" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <img class="pied-logo" src="../../images/logo.png" alt="Klivio" width="243" height="88">
+
+    <nav class="pied-mentions" aria-labelledby="titre-mentions">
+      <h2 id="titre-mentions">Mentions légales</h2>
+      <ul>
+        <li><a href="#">CGU</a></li>
+        <li><a href="#">CGV</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="pied-coordonnees" aria-labelledby="titre-coordonnees">
+      <h2 id="titre-coordonnees">Coordonnées</h2>
+      <address>
+        <p><img src="../../images/icons/adresse.svg" alt="Adresse" width="24" height="24"><span>1 place république,<br>75003 Paris</span></p>
+        <p><img src="../../images/icons/telephone.svg" alt="Téléphone" width="24" height="24"><a href="tel:+33102030405">01.02.03.04.05</a></p>
+        <p><img src="../../images/icons/email.svg" alt="Email" width="24" height="24"><a href="mailto:contact@klivio.fr">contact@klivio.fr</a></p>
+      </address>
+    </section>
+
+    <p class="pied-compte">
+      <a class="bouton bouton-blanc" href="#contact">Connexion</a>
+      <a class="bouton bouton-degrade" href="#contact">Inscription</a>
+    </p>
+
+    <p class="pied-copyright">© Klivio -&nbsp; 2025</p>
+
+    <div class="pied-reseaux">
+      <p>Suivez - nous</p> 
+      <ul>
+        <li><a href="https://www.facebook.com/"><img src="../../images/icons/facebook.svg" alt="Facebook" width="30" height="30"></a></li>
+        <li><a href="https://x.com/"><img src="../../images/icons/x.svg" alt="X" width="30" height="30"></a></li>
+        <li><a href="https://www.instagram.com/"><img src="../../images/icons/instagram.svg" alt="Instagram" width="30" height="30"></a></li>
+        <li><a href="https://www.linkedin.com/"><img src="../../images/icons/linkedin.svg" alt="LinkedIn" width="30" height="30"></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
